@@ -1,0 +1,30 @@
+{
+  "total_passed": 876,
+  "failed": 0,
+  "suites": {
+    "last_results.json": 549,
+    "vision_results.json": 19,
+    "teleop_results.json": 21,
+    "aimpoint_results.json": 33,
+    "shooter_results.json": 44,
+    "shooter_integration_results.json": 20,
+    "field_drive_results.json": 114,
+    "robot_api_results.json": 59,
+    "startup_results.json": 8,
+    "bad_read_results.json": 8,
+    "Example": 1
+  },
+  "door_cases": 14,
+  "door_range_deg": "180.0",
+  "sdk_compiled_method_verified": true,
+  "auto_calls_added": false,
+  "test_Shooter_Example_unchanged": true,
+  "physical_angle_verified": false,
+  "flashed": false,
+  "source_sha256": {
+    "Subcode": "b609da832a14ddc3f2d5e3ef27953ba06ae4d49eb959cb88fe8021756fdfc70f",
+    "test": "b2e180be059247a75a37d84c35ec154ad5903091326216629e8a5c15ceaa4413",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "Example": "d50e102df097dc498a160a99a32a9600a13528f3a5f5fcccb8a846ec0f980e20"
+  }
+}

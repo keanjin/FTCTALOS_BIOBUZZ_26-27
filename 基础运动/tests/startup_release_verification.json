@@ -1,0 +1,31 @@
+{
+  "total_passed": 850,
+  "failed": 0,
+  "suites": {
+    "last_results.json": 549,
+    "vision_results.json": 19,
+    "teleop_results.json": 17,
+    "aimpoint_results.json": 33,
+    "shooter_results.json": 44,
+    "shooter_integration_results.json": 20,
+    "field_drive_results.json": 114,
+    "robot_api_results.json": 45,
+    "startup_results.json": 8,
+    "Example unittest": 1
+  },
+  "startup_cases": 8,
+  "apk": "E:\\FTC\\26-27\\code\\_build\\diagnostic\\TeamCode-startup-fix.apk",
+  "apk_sha256": "1ece91de6d0165f22f5fa9c25812dc9b95b607faff7c5828572f40f9cafb242e",
+  "sdk_compiled": true,
+  "startup_wait_s": 5.0,
+  "robot_flashed": false,
+  "physical_retest": false,
+  "motion_migrated_to_pedro": false,
+  "vision_test_fixture": "temporary zero-offset tag-centre copies only; production calibration preserved",
+  "source_sha256": {
+    "Subcode": "48cde397b3420174e7eb63ca71bbe8aac1074c8d355518925f6261d0593f4646",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "test": "09a1b7df48ed3068b614796885b6da6e8a9d515c11303feaead0f0ae66a7c2fe",
+    "Example": "d50e102df097dc498a160a99a32a9600a13528f3a5f5fcccb8a846ec0f980e20"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "name": "early-START-waits-for-CALIBRATING-then-runs-real-test",
+      "ok": true
+    },
+    {
+      "name": "already-READY-starts-without-unconditional-delay",
+      "ok": true
+    },
+    {
+      "name": "permanent-CALIBRATING-times-out-with-no-power",
+      "ok": true
+    },
+    {
+      "name": "STOP-during-calibration-exits-without-fault-or-power",
+      "ok": true
+    },
+    {
+      "name": "hardware-fault-during-wait-fails-without-full-timeout",
+      "ok": true
+    },
+    {
+      "name": "runtime-CALIBRATING-still-stops-immediately",
+      "ok": true
+    },
+    {
+      "name": "held-mechanism-inputs-never-power-during-calibration",
+      "ok": true
+    },
+    {
+      "name": "thread-interruption-cancels-calibration-without-fault",
+      "ok": true
+    }
+  ]
+}

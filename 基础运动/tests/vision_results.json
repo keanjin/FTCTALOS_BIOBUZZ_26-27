@@ -1,0 +1,87 @@
+{
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "name": "vision/aim-specific-id-25.0",
+      "ok": true
+    },
+    {
+      "name": "vision/aim-specific-id--25.0",
+      "ok": true
+    },
+    {
+      "name": "vision/aim-specific-id-0.0",
+      "ok": true
+    },
+    {
+      "name": "vision/missing-id-no-search",
+      "ok": true
+    },
+    {
+      "name": "vision/null-result-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/invalid-result-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/stale-result-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/negative-result-age-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/nan-tag-error-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/nan-camera-timestamp-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/camera-read-exception-no-motion",
+      "ok": true
+    },
+    {
+      "name": "vision/frozen-centered-frame-clears-live-status",
+      "ok": true
+    },
+    {
+      "name": "vision/frozen-offcenter-stops",
+      "ok": true
+    },
+    {
+      "name": "vision/target-loss-stops-and-returns",
+      "ok": true
+    },
+    {
+      "name": "vision/STOP-during-aim-aborts",
+      "ok": true
+    },
+    {
+      "name": "vision/negative-ID-rejected",
+      "ok": true
+    },
+    {
+      "name": "vision/camera-optional-for-chassis",
+      "ok": true
+    },
+    {
+      "name": "vision/nonzero-sticks-interrupt-aim",
+      "ok": true
+    },
+    {
+      "name": "vision/mid-aim-stick-interrupts",
+      "ok": true
+    },
+    {
+      "name": "vision/manual-resumes-after-aim",
+      "ok": true
+    }
+  ]
+}

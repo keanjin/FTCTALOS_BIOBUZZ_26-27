@@ -1,0 +1,36 @@
+{
+  "total_passed": 862,
+  "failed": 0,
+  "suites": {
+    "last_results.json": 549,
+    "vision_results.json": 19,
+    "teleop_results.json": 21,
+    "aimpoint_results.json": 33,
+    "shooter_results.json": 44,
+    "shooter_integration_results.json": 20,
+    "field_drive_results.json": 114,
+    "robot_api_results.json": 45,
+    "startup_results.json": 8,
+    "bad_read_results.json": 8,
+    "Example unittest": 1
+  },
+  "manual_binding_checks": 21,
+  "actual_start_checks": 4,
+  "physical_direction_verified": false,
+  "changed": "test.java invert left_stick_y sign only; lateral/turn/start/other mechanisms preserved",
+  "preserved_start": {
+    "START_X_CM": "-165",
+    "START_Y_CM": "164.3",
+    "START_HEADING_DEG": "180"
+  },
+  "sdk_build": true,
+  "flashed": false,
+  "source_sha256": {
+    "test": "b2e180be059247a75a37d84c35ec154ad5903091326216629e8a5c15ceaa4413",
+    "Subcode": "0bb3d59de4a23ab7e63afc691bd24b8b11bfce6551b946b640df4f1edc244ba3",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "Example": "d50e102df097dc498a160a99a32a9600a13528f3a5f5fcccb8a846ec0f980e20"
+  },
+  "apk": "E:\\FTC\\26-27\\code\\_build\\diagnostic\\TeamCode-manual-forward-fix.apk",
+  "apk_sha256": "05f27a550d790072102377cf4e7b41c06608944f1937053e3bb1cc32cf65d269"
+}

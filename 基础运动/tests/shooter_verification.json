@@ -1,0 +1,43 @@
+{
+  "suites": {
+    "last_results.json": 549,
+    "vision_results.json": 19,
+    "teleop_results.json": 17,
+    "aimpoint_results.json": 33,
+    "shooter_results.json": 35,
+    "shooter_integration_results.json": 20,
+    "Example unittest": 1
+  },
+  "total_passed": 674,
+  "failed": 0,
+  "source_sha256": {
+    "Example.java": "c3841b22b91505af1ad79a72815be76f56b80027bc69e5b6875931147ff392f1",
+    "Subcode.java": "335f5d953acb23d2d2f4bdcabdb29a8459105798ef25abda37e055f853ff5bee",
+    "Shooter.java": "4f7463282c1605da43f3b71e3bf79a8eb5fbfe4d338d14512b9a19499229afca",
+    "test.java": "835db1bdedec915b9094e6ab9fcf62bd99525ee29930340e6dc402b8012657ac"
+  },
+  "production_reference": "Double.NaN",
+  "hardware_tested": false,
+  "flashed": false,
+  "apk": "E:\\FTC\\26-27\\code\\TeamCode\\build\\outputs\\apk\\debug\\TeamCode-debug.apk",
+  "apk_bytes": 51366708,
+  "apk_sha256": "898128574971cb726678df56b3e3da26e06264de92eaef2618adb9598187a5cd",
+  "dex_defined_classes": {
+    "Subcode": "classes8.dex",
+    "Example": "classes8.dex",
+    "Shooter": "classes8.dex",
+    "test": "classes8.dex"
+  },
+  "compiled_sources_fresh": true,
+  "real_sdk_assemble": true,
+  "comment_audit": {
+    "Subcode": {
+      "variables": 153,
+      "missing": 0
+    },
+    "Shooter": {
+      "variables": 54,
+      "missing": 0
+    }
+  }
+}

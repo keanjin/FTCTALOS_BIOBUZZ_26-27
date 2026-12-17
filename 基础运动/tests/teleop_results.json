@@ -1,0 +1,92 @@
+{
+  "total": 21,
+  "passed": 20,
+  "failed": 1,
+  "results": [
+    {
+      "name": "unconfigured/reject-unconfigured-test-start",
+      "ok": true
+    },
+    {
+      "name": "configured/TeleOp-registration",
+      "ok": false,
+      "error": "java.lang.AssertionError: DS program must be TeleOp named test"
+    },
+    {
+      "name": "configured/A-held-triggers-once",
+      "ok": true
+    },
+    {
+      "name": "configured/A-release-repress-triggers-twice",
+      "ok": true
+    },
+    {
+      "name": "configured/A-held-through-blocking-aim-no-repeat",
+      "ok": true
+    },
+    {
+      "name": "configured/neutral-no-motion",
+      "ok": true
+    },
+    {
+      "name": "configured/stick-deadband",
+      "ok": true
+    },
+    {
+      "name": "configured/left-forward-sign-corrected",
+      "ok": true
+    },
+    {
+      "name": "configured/left-backward-sign-corrected",
+      "ok": true
+    },
+    {
+      "name": "configured/left-right-uses-old-longitudinal-channel",
+      "ok": true
+    },
+    {
+      "name": "configured/left-left-uses-opposite-longitudinal-channel",
+      "ok": true
+    },
+    {
+      "name": "configured/right-stick-clockwise",
+      "ok": true
+    },
+    {
+      "name": "configured/right-stick-counterclockwise",
+      "ok": true
+    },
+    {
+      "name": "configured/combined-input-power-limit",
+      "ok": true
+    },
+    {
+      "name": "configured/manual-metre-telemetry",
+      "ok": true
+    },
+    {
+      "name": "configured/STOP-before-start",
+      "ok": true
+    },
+    {
+      "name": "configured/manual-IMU-fault-stops",
+      "ok": true
+    },
+    {
+      "name": "actual-start/actual-start-forward-sign-corrected",
+      "ok": true
+    },
+    {
+      "name": "actual-start/actual-start-right-channel-swap",
+      "ok": true
+    },
+    {
+      "name": "actual-start/actual-start-right-stick-turn-unchanged",
+      "ok": true
+    },
+    {
+      "name": "actual-start/actual-start-diagonal-plus-turn",
+      "ok": true
+    }
+  ]
+}

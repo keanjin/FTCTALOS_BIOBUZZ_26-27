@@ -1,0 +1,259 @@
+{
+  "total": 63,
+  "passed": 63,
+  "failed": 0,
+  "results": [
+    {
+      "name": "RobotApiBehaviorTest/public-api-lazy-init-standby-intake-mapping-stop",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/public-start-idempotent",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/intake-full-power-independent-of-chassis",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/intake-stays-running-through-MOVE",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/unused-hardware-remains-uninitialized",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/partial-intake-init-failure-leaves-no-active-side",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-0-NaN",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-1-NaN",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-0-Infinity",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-1-Infinity",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-0-1.1",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-1-1.1",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-0--1.1",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/invalid-power-1--1.1",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/second-intake-write-failure-stops-first-and-flywheel",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/intake-stop-failure-still-stops-other-groups",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/drive-stop-failure-still-stops-intakes",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/STOP-stops-active-mechanisms",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/sensor-fault-stops-active-mechanisms",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/Intake-before-START-rejected",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/Shooter-before-START-rejected",
+      "ok": true
+    },
+    {
+      "name": "RobotApiBehaviorTest/stop-before-start-does-not-initialize",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/no-tag-turn-to-hive-ground-point-only",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/bad-fallback-update-is-atomic",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/180-degree-tie-turns-right",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/wrap350-to10-takes-short-right-turn",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/field-location-not-relative-origin",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/missing-camera-still-allows-localized-coarse-turn",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/visible-tag-has-priority-over-ground-point",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/tag-appearance-interrupts-coarse-turn",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/tag-loss-during-vision-returns-to-ground-point",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/wrong-tag-does-not-steal-visual-aim",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/seen-tag-invalid-3D-stops-without-coarse",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/already-coarse-facing-waits-briefly-not-visual-success",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/tag-can-arrive-during-coarse-wait",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/coincident-ground-point-does-not-invent-bearing",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/STOP-during-coarse-aborts",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/IMU-fault-during-coarse-aborts",
+      "ok": true
+    },
+    {
+      "name": "HiveFallbackBehaviorTest/coarse-timeout-bounds-motor-output",
+      "ok": true
+    },
+    {
+      "name": "TestFailureDiagnosticsTest/right-bumper-missing-intake-error-visible",
+      "ok": true
+    },
+    {
+      "name": "TestFailureDiagnosticsTest/right-trigger-missing-intake-error-visible",
+      "ok": true
+    },
+    {
+      "name": "TestFailureDiagnosticsTest/START-calibration-timeout-error-visible",
+      "ok": true
+    },
+    {
+      "name": "TestFailureDiagnosticsTest/RB-with-named-devices-does-not-stop-early",
+      "ok": true
+    },
+    {
+      "name": "TestFailureDiagnosticsTest/A-with-named-devices-does-not-stop-early",
+      "ok": true
+    },
+    {
+      "name": "TestFailureDiagnosticsTest/operator-STOP-during-aim-is-not-a-hardware-error",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/door-zero-half-full-converts-to-normalized-position",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/unused-door-has-no-INIT-START-or-exit-command",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/missing-unused-door-does-not-break-other-routes",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/first-call-is-lazy-and-later-calls-use-cached-servo",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/invalid-door-angle--1.0",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/invalid-door-angle-181.0",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/invalid-door-angle-NaN",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/invalid-door-angle-Infinity",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/invalid-door-angle--Infinity",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/door-before-START-rejected-without-initializing",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/door-after-STOP-rejected-without-fault-red",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/missing-requested-door-stops-active-motors-and-reports-name",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/servo-write-failure-stops-drive-and-records-stack",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/route-exit-does-not-command-door-back-to-zero",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/capital-Door-uses-normalized-position-directly",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/capital-Door-rejects-position--1.0",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/capital-Door-rejects-position-1.01",
+      "ok": true
+    },
+    {
+      "name": "DoorServoBehaviorTest/capital-Door-rejects-position-NaN",
+      "ok": true
+    }
+  ]
+}

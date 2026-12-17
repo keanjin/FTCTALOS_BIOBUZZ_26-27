@@ -1,0 +1,351 @@
+{
+  "total": 86,
+  "passed": 86,
+  "failed": 0,
+  "results": [
+    {
+      "name": "production/production-new-sample-constants",
+      "ok": true
+    },
+    {
+      "name": "production/production-reference-point-targets-reference-rpm",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/startup-is-off",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/reverse-float-power-mode",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/missing-optional-motor",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/no-tag-uses-configured-standby",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/seen-tag-without-3D-stops",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/repeated-start-is-not-a-toggle",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/stall-fault-latches",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/projectile-equation-analytic",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/unreachable-height",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/invalid-trajectory-inputs",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/negative-raw-feedback-reduces-power-above-target",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/power-rises-when-speed-drops",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/independent-motor-converges-to-standby",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/power-is-capped-never-reversed-and-no-time-advance-is-safe",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/reverse-and-overspeed-faults-remove-power",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/invalid-encoder-and-io-faults-remove-power",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/stop-and-restart-clears-controller",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/missing-reference-rejects-auto-only",
+      "ok": true
+    },
+    {
+      "name": "unconfigured/telemetry-stays-in-one-packet",
+      "ok": true
+    },
+    {
+      "name": "configured/startup-is-off",
+      "ok": true
+    },
+    {
+      "name": "configured/reverse-float-power-mode",
+      "ok": true
+    },
+    {
+      "name": "configured/missing-optional-motor",
+      "ok": true
+    },
+    {
+      "name": "configured/no-tag-uses-configured-standby",
+      "ok": true
+    },
+    {
+      "name": "configured/seen-tag-without-3D-stops",
+      "ok": true
+    },
+    {
+      "name": "configured/repeated-start-is-not-a-toggle",
+      "ok": true
+    },
+    {
+      "name": "configured/stall-fault-latches",
+      "ok": true
+    },
+    {
+      "name": "configured/projectile-equation-analytic",
+      "ok": true
+    },
+    {
+      "name": "configured/unreachable-height",
+      "ok": true
+    },
+    {
+      "name": "configured/invalid-trajectory-inputs",
+      "ok": true
+    },
+    {
+      "name": "configured/negative-raw-feedback-reduces-power-above-target",
+      "ok": true
+    },
+    {
+      "name": "configured/power-rises-when-speed-drops",
+      "ok": true
+    },
+    {
+      "name": "configured/independent-motor-converges-to-standby",
+      "ok": true
+    },
+    {
+      "name": "configured/power-is-capped-never-reversed-and-no-time-advance-is-safe",
+      "ok": true
+    },
+    {
+      "name": "configured/reverse-and-overspeed-faults-remove-power",
+      "ok": true
+    },
+    {
+      "name": "configured/invalid-encoder-and-io-faults-remove-power",
+      "ok": true
+    },
+    {
+      "name": "configured/stop-and-restart-clears-controller",
+      "ok": true
+    },
+    {
+      "name": "configured/reference-target-and-encoder-conversion",
+      "ok": true
+    },
+    {
+      "name": "configured/realtime-distance-changes-target",
+      "ok": true
+    },
+    {
+      "name": "configured/muzzle-offset-applied-to-reference-and-live",
+      "ok": true
+    },
+    {
+      "name": "configured/lateral-range-is-vector-not-scalar",
+      "ok": true
+    },
+    {
+      "name": "configured/ready-requires-continuous-measured-speed",
+      "ok": true
+    },
+    {
+      "name": "configured/toggle-off-removes-power",
+      "ok": true
+    },
+    {
+      "name": "configured/lost-target-standby-and-reacquisition-auto",
+      "ok": true
+    },
+    {
+      "name": "configured/wrong-tag-or-invalid-vector-stops",
+      "ok": true
+    },
+    {
+      "name": "configured/behind-muzzle-unreachable-and-overlimit-rejected",
+      "ok": true
+    },
+    {
+      "name": "configured/explicit-stop-clears-output-and-ready",
+      "ok": true
+    },
+    {
+      "name": "configured/telemetry-stays-in-one-packet",
+      "ok": true
+    },
+    {
+      "name": "angle-changed/changed-geometry-preserves-reference-conditions",
+      "ok": true
+    },
+    {
+      "name": "height-changed/changed-geometry-preserves-reference-conditions",
+      "ok": true
+    },
+    {
+      "name": "pidf-changed/subcode-pidf-controls-power-not-hub",
+      "ok": true
+    },
+    {
+      "name": "integral/saturated-output-does-not-wind-up-integral",
+      "ok": true
+    },
+    {
+      "name": "integral/long-gap-keeps-integral-and-caps-step",
+      "ok": true
+    },
+    {
+      "name": "capped/startup-is-off",
+      "ok": true
+    },
+    {
+      "name": "capped/reverse-float-power-mode",
+      "ok": true
+    },
+    {
+      "name": "capped/missing-optional-motor",
+      "ok": true
+    },
+    {
+      "name": "capped/no-tag-uses-configured-standby",
+      "ok": true
+    },
+    {
+      "name": "capped/seen-tag-without-3D-stops",
+      "ok": true
+    },
+    {
+      "name": "capped/repeated-start-is-not-a-toggle",
+      "ok": true
+    },
+    {
+      "name": "capped/stall-fault-latches",
+      "ok": true
+    },
+    {
+      "name": "capped/projectile-equation-analytic",
+      "ok": true
+    },
+    {
+      "name": "capped/unreachable-height",
+      "ok": true
+    },
+    {
+      "name": "capped/invalid-trajectory-inputs",
+      "ok": true
+    },
+    {
+      "name": "capped/negative-raw-feedback-reduces-power-above-target",
+      "ok": true
+    },
+    {
+      "name": "capped/power-rises-when-speed-drops",
+      "ok": true
+    },
+    {
+      "name": "capped/independent-motor-converges-to-standby",
+      "ok": true
+    },
+    {
+      "name": "capped/power-is-capped-never-reversed-and-no-time-advance-is-safe",
+      "ok": true
+    },
+    {
+      "name": "capped/reverse-and-overspeed-faults-remove-power",
+      "ok": true
+    },
+    {
+      "name": "capped/invalid-encoder-and-io-faults-remove-power",
+      "ok": true
+    },
+    {
+      "name": "capped/stop-and-restart-clears-controller",
+      "ok": true
+    },
+    {
+      "name": "capped/reference-target-and-encoder-conversion",
+      "ok": true
+    },
+    {
+      "name": "capped/realtime-distance-changes-target",
+      "ok": true
+    },
+    {
+      "name": "capped/muzzle-offset-applied-to-reference-and-live",
+      "ok": true
+    },
+    {
+      "name": "capped/lateral-range-is-vector-not-scalar",
+      "ok": true
+    },
+    {
+      "name": "capped/ready-requires-continuous-measured-speed",
+      "ok": true
+    },
+    {
+      "name": "capped/toggle-off-removes-power",
+      "ok": true
+    },
+    {
+      "name": "capped/lost-target-standby-and-reacquisition-auto",
+      "ok": true
+    },
+    {
+      "name": "capped/wrong-tag-or-invalid-vector-stops",
+      "ok": true
+    },
+    {
+      "name": "capped/behind-muzzle-unreachable-and-overlimit-rejected",
+      "ok": true
+    },
+    {
+      "name": "capped/explicit-stop-clears-output-and-ready",
+      "ok": true
+    },
+    {
+      "name": "capped/power-cap-does-not-claim-unreached-speed-ready",
+      "ok": true
+    },
+    {
+      "name": "capped/telemetry-stays-in-one-packet",
+      "ok": true
+    },
+    {
+      "name": "invalid-pid/invalid-controller-config-fails-closed",
+      "ok": true
+    },
+    {
+      "name": "invalid-power/invalid-controller-config-fails-closed",
+      "ok": true
+    },
+    {
+      "name": "invalid-sign/invalid-controller-config-fails-closed",
+      "ok": true
+    }
+  ]
+}

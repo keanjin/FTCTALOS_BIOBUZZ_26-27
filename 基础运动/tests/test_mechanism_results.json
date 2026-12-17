@@ -1,0 +1,88 @@
+{
+  "total": 18,
+  "passed": 9,
+  "failed": 9,
+  "results": [
+    {
+      "name": "RT-opens-at-normalized-1-feeds",
+      "ok": false,
+      "error": "java.lang.AssertionError: intake state"
+    },
+    {
+      "name": "RB-held-closes-feeds-and-stops-flywheel",
+      "ok": false,
+      "error": "java.lang.AssertionError: intake state"
+    },
+    {
+      "name": "LB-held-closes-reverses-and-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "idle-closes-and-stops-all-mechanisms",
+      "ok": true
+    },
+    {
+      "name": "RT-priority-over-both-bumpers",
+      "ok": false,
+      "error": "java.lang.AssertionError: intake state"
+    },
+    {
+      "name": "RB-priority-over-LB",
+      "ok": false,
+      "error": "java.lang.AssertionError: intake state"
+    },
+    {
+      "name": "partial-RT-press-is-active",
+      "ok": false,
+      "error": "java.lang.AssertionError: intake state"
+    },
+    {
+      "name": "RT-at-deadzone-boundary-stays-idle",
+      "ok": true
+    },
+    {
+      "name": "release-RT-to-RB",
+      "ok": false,
+      "error": "java.lang.AssertionError: door position 0.55 expected 1.0"
+    },
+    {
+      "name": "release-RT-to-LB",
+      "ok": false,
+      "error": "java.lang.AssertionError: door position 0.55 expected 1.0"
+    },
+    {
+      "name": "release-RT-to-idle",
+      "ok": false,
+      "error": "java.lang.AssertionError: door position 0.55 expected 1.0"
+    },
+    {
+      "name": "gamepad2-A-toggles-flywheel-on-then-off",
+      "ok": true
+    },
+    {
+      "name": "gamepad2-A-held-toggles-only-once",
+      "ok": true
+    },
+    {
+      "name": "RT-does-not-stop-running-flywheel",
+      "ok": true
+    },
+    {
+      "name": "release-RT-still-closes-during-blocking-aim",
+      "ok": true
+    },
+    {
+      "name": "gamepad2-A-release-repress-on-off-on-off",
+      "ok": true
+    },
+    {
+      "name": "voltage-compensation-scales-intake-at-10V",
+      "ok": false,
+      "error": "java.lang.AssertionError: intake not compensated: 0.0 0.0"
+    },
+    {
+      "name": "STOP-then-sensor-error-is-not-hardware-fault",
+      "ok": true
+    }
+  ]
+}

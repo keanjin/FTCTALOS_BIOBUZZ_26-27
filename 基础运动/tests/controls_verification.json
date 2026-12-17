@@ -1,0 +1,105 @@
+{
+  "total_passed": 836,
+  "failed": 0,
+  "suites": {
+    "last_results.json": 549,
+    "vision_results.json": 19,
+    "teleop_results.json": 17,
+    "aimpoint_results.json": 33,
+    "shooter_results.json": 44,
+    "shooter_integration_results.json": 20,
+    "field_drive_results.json": 114,
+    "robot_api_results.json": 39,
+    "current Example unittest": 1
+  },
+  "source_sha256": {
+    "Subcode": "5b50241c474d5046181c1cb038803751e26609cf777652df4526026eb8d98aa5",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "test": "0622c24a6f0fb7cde99650335ef00f74758313d57c725904286210aac881a03a",
+    "Example": "d50e102df097dc498a160a99a32a9600a13528f3a5f5fcccb8a846ec0f980e20"
+  },
+  "compiled_sources_fresh": true,
+  "real_sdk_assemble": true,
+  "apk": "E:\\FTC\\26-27\\code\\TeamCode\\build\\outputs\\apk\\debug\\TeamCode-debug.apk",
+  "apk_bytes": 51354096,
+  "apk_sha256": "c44b18a37cae375bc664898d8a49e525b121c690b3f496408eb6e396e0c79e6d",
+  "dex_defined_classes": {
+    "Subcode": "classes8.dex",
+    "Example": "classes8.dex",
+    "Shooter": "classes8.dex",
+    "test": "classes8.dex"
+  },
+  "current_settings": {
+    "Subcode": {
+      "MAX_POWER": "0.8",
+      "TRANSLATION_POWER": "0.8",
+      "TURN_POWER": "0.30",
+      "HIVE_COARSE_WAIT_SECONDS": "0.25",
+      "POSITION_KP": "0.025",
+      "HEADING_KP": "0.020",
+      "HEADING_KD": "0.0015",
+      "POSITION_TOLERANCE_CM": "1.5",
+      "HEADING_TOLERANCE_DEG": "1.5",
+      "SETTLE_SECONDS": "0.05",
+      "AIM_OFFSET_X_CM": "0",
+      "AIM_OFFSET_Y_CM": "0",
+      "AIM_OFFSET_Z_CM": "0",
+      "CAMERA_PITCH_DEG": "30.0",
+      "AIM_DEADBAND_DEG": "0.2"
+    },
+    "Shooter": {
+      "REFERENCE_CAMERA_DISTANCE_M": "1.11",
+      "STANDBY_RPM": "3000",
+      "REFERENCE_RPM": "3150",
+      "REFERENCE_ANGLE_FROM_VERTICAL_DEG": "35",
+      "LAUNCH_ANGLE_FROM_VERTICAL_DEG": "35",
+      "REFERENCE_EXIT_HEIGHT_M": "0.32",
+      "EXIT_HEIGHT_M": "0.32",
+      "MUZZLE_FORWARD_OF_CAMERA_M": "0.05",
+      "MUZZLE_RIGHT_OF_CAMERA_M": "0.0",
+      "MUZZLE_UP_OF_CAMERA_M": "-0.05",
+      "HIVE_AIM_HEIGHT_M": "1.51257",
+      "CALIBRATED_TAG_ID": "30",
+      "ENCODER_TICKS_PER_REV": "28",
+      "WHEEL_DIAMETER_M": "0.072",
+      "WHEEL_PER_MOTOR_REV": "1.0",
+      "RATED_RPM": "6000",
+      "MAX_COMMAND_RPM": "5500",
+      "PID_P": "10",
+      "PID_I": "3",
+      "PID_D": "0",
+      "PID_F": "32767.0 / (RATED_RPM * ENCODER_TICKS_PER_REV / 60)",
+      "RPM_TOLERANCE": "75",
+      "READY_SECONDS": "0.25",
+      "RESPONSE_TIMEOUT_SECONDS": "2"
+    },
+    "test": {
+      "TARGET_TAG_ID": "30",
+      "HIVE_BOTTOM_X_CM": "-30.5",
+      "HIVE_BOTTOM_Y_CM": "30.5",
+      "START_X_CM": "0",
+      "START_Y_CM": "0",
+      "START_HEADING_DEG": "0"
+    },
+    "Example": {
+      "START_X_CM": "-165",
+      "START_Y_CM": "164.3",
+      "START_HEADING_DEG": "180",
+      "HIVE_BOTTOM_X_CM": "-30.5",
+      "HIVE_BOTTOM_Y_CM": "30.5"
+    }
+  },
+  "example_changed_externally_since_backup": true,
+  "comment_audit": {
+    "Subcode": {
+      "variables": 178,
+      "missing": 0
+    },
+    "Shooter": {
+      "variables": 58,
+      "missing": 0
+    }
+  },
+  "agent_flashed_robot": false,
+  "agent_hardware_tested": false
+}

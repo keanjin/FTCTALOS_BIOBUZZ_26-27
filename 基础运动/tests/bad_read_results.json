@@ -1,0 +1,39 @@
+{
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "name": "single-BAD_READ-at-Shooter-start-pauses-all-and-recovers",
+      "ok": true
+    },
+    {
+      "name": "last-allowed-retry-recovers-without-resetting-pose",
+      "ok": true
+    },
+    {
+      "name": "persistent-BAD_READ-exits-after-three-extra-reads",
+      "ok": true
+    },
+    {
+      "name": "STOP-during-retry-cancels-before-another-I2C-read",
+      "ok": true
+    },
+    {
+      "name": "thread-cancel-during-retry-is-not-a-hardware-fault",
+      "ok": true
+    },
+    {
+      "name": "fresh-hardware-fault-is-not-masked-by-bad-read-recovery",
+      "ok": true
+    },
+    {
+      "name": "INIT-bad-read-can-recover-into-normal-calibration",
+      "ok": true
+    },
+    {
+      "name": "MOVE-pauses-and-resumes-only-after-a-fresh-read",
+      "ok": true
+    }
+  ]
+}

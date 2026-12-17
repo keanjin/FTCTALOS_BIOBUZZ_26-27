@@ -1,0 +1,56 @@
+[
+  {
+    "script": "run_host_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_host_tests.py.log",
+    "last_output": "-10/invalid-parameter-absolute-turn-Infinity\nPASS heading-10/invalid-parameter-absolute-turn--Infinity\nPASS heading-10/each-action-finally-stops\nPASS heading-10/route-return-immediately-stops\nPASS heading-10/one-stop-failure-still-stops-other-motors\nPASS heading-10/interrupted-route-finally-stops\nPASS nan-y/reject-unconfigured-start\nPASS nan-heading/reject-unconfigured-start\nPASS infinite-x/reject-unconfigured-start\nTOTAL 549 | PASS 549 | FAIL 0\n"
+  },
+  {
+    "script": "run_vision_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_vision_tests.py.log",
+    "last_output": "n\nPASS vision/nan-camera-timestamp-no-motion\nPASS vision/camera-read-exception-no-motion\nPASS vision/frozen-centered-frame-clears-live-status\nPASS vision/frozen-offcenter-stops\nPASS vision/target-loss-stops-and-returns\nPASS vision/STOP-during-aim-aborts\nPASS vision/negative-ID-rejected\nPASS vision/camera-optional-for-chassis\nPASS vision/nonzero-sticks-paused-during-aim\nPASS vision/manual-resumes-after-aim\n{'total': 19, 'passed': 19, 'failed': 0}\n"
+  },
+  {
+    "script": "run_teleop_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_teleop_tests.py.log",
+    "last_output": "ion\nPASS configured/stick-deadband\nPASS configured/left-stick-forward\nPASS configured/left-stick-backward\nPASS configured/left-stick-right\nPASS configured/left-stick-left\nPASS configured/right-stick-clockwise\nPASS configured/right-stick-counterclockwise\nPASS configured/combined-input-power-limit\nPASS configured/manual-metre-telemetry\nPASS configured/STOP-before-start\nPASS configured/manual-IMU-fault-stops\n{'total': 17, 'passed': 17, 'failed': 0}\n"
+  },
+  {
+    "script": "run_aim_point_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_aim_point_tests.py.log",
+    "last_output": "ometry\nPASS y-up-upright-tag/y-up-upright-tag-geometry\nPASS pitch0/pitch0-geometry\nPASS pitch90/pitch90-geometry\nPASS pitch-minus45/pitch-minus45-geometry\nPASS invalid-pitch/invalid-pitch-geometry\nPASS z-forward/z-forward-geometry\nPASS z-roll90/z-roll90-geometry\nPASS z-pitch90/z-pitch90-geometry\nPASS z-roll90-yaw90/z-roll90-yaw90-geometry\nPASS z-roll180/z-roll180-geometry\nPASS invalid-z/invalid-z-geometry\n{'total': 33, 'passed': 33, 'failed': 0}\n"
+  },
+  {
+    "script": "test_example.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-test_example.py.log",
+    "last_output": "PASS: actual Example + Subcode; current user route, live telemetry, early STOP\ntest_current_route_uses_motion_lifecycle (__main__.ExampleTest.test_current_route_uses_motion_lifecycle) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 1.442s\n\nOK\n"
+  },
+  {
+    "script": "run_shooter_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_shooter_tests.py.log",
+    "last_output": "onfigured/reversed-encoder-stops\nPASS configured/overspeed-stops\nPASS configured/infinite-encoder-value-stops\nPASS configured/missing-encoder-response-stops-after-timeout\nPASS configured/explicit-stop-clears-output-and-ready\nPASS configured/complete-telemetry-even-when-off\nPASS angle-changed/changed-geometry-preserves-reference-conditions\nPASS height-changed/changed-geometry-preserves-reference-conditions\n{'total': 44, 'passed': 44, 'failed': 0}\n"
+  },
+  {
+    "script": "run_shooter_integration_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_shooter_integration_tests.py.log",
+    "last_output": "integration/route-return-stops-and-IDLE-button-cannot-rearm\nPASS integration/route-runtime-exception-stops-flywheel\nPASS integration/route-interruption-stops-flywheel\nPASS integration/one-drive-stop-failure-still-stops-flywheel-and-camera\nPASS integration/switching-selected-tag-immediately-stops-output\nPASS integration/full-telemetry-same-packet\nPASS integration/unrelated-route-does-not-initialize-shooter\n{'total': 20, 'passed': 20, 'failed': 0}\n"
+  },
+  {
+    "script": "run_field_drive_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_field_drive_tests.py.log",
+    "last_output": "PASS slow-turn/heading--90.0-field-direction-2\nPASS slow-turn/heading--90.0-field-direction-3\nPASS slow-turn/independent-translation-and-turn-limits\nPASS slow-turn/diagonal-vector-respects-translation-limit\nPASS slow-turn/field-translation-while-turning\nPASS slow-turn/after-turn-stick-forward-is-still-field-plus-Y\nPASS slow-turn/MOVE-uses-translation-limit\nPASS slow-turn/TURN-uses-independent-turn-limit\n{'total': 114, 'passed': 114, 'failed': 0}\n"
+  },
+  {
+    "script": "run_robot_api_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\diagnostics-run_robot_api_tests.py.log",
+    "last_output": "/right-bumper-missing-intake-error-visible\nPASS TestFailureDiagnosticsTest/right-trigger-missing-intake-error-visible\nPASS TestFailureDiagnosticsTest/START-not-READY-error-visible\nPASS TestFailureDiagnosticsTest/RB-with-named-devices-does-not-stop-early\nPASS TestFailureDiagnosticsTest/RT-with-named-devices-does-not-stop-early\nPASS TestFailureDiagnosticsTest/operator-STOP-during-aim-is-not-a-hardware-error\n{'total': 45, 'passed': 45, 'failed': 0}\n"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "script": "run_host_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_host_tests.py.log",
+    "output": "ty\nPASS heading-10/each-action-finally-stops\nPASS heading-10/route-return-immediately-stops\nPASS heading-10/one-stop-failure-still-stops-other-motors\nPASS heading-10/interrupted-route-finally-stops\nPASS nan-y/reject-unconfigured-start\nPASS nan-heading/reject-unconfigured-start\nPASS infinite-x/reject-unconfigured-start\nTOTAL 549 | PASS 549 | FAIL 0\n"
+  },
+  {
+    "script": "run_vision_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_vision_tests.py.log",
+    "output": "/frozen-centered-frame-clears-live-status\nPASS vision/frozen-offcenter-stops\nPASS vision/target-loss-stops-and-returns\nPASS vision/STOP-during-aim-aborts\nPASS vision/negative-ID-rejected\nPASS vision/camera-optional-for-chassis\nPASS vision/nonzero-sticks-paused-during-aim\nPASS vision/manual-resumes-after-aim\n{'total': 19, 'passed': 19, 'failed': 0}\n"
+  },
+  {
+    "script": "run_teleop_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_teleop_tests.py.log",
+    "output": "/manual-metre-telemetry\nPASS configured/STOP-before-start\nPASS configured/manual-IMU-fault-stops\nPASS actual-start/actual-start-forward-sign-corrected\nPASS actual-start/actual-start-right-channel-swap\nPASS actual-start/actual-start-right-stick-turn-unchanged\nPASS actual-start/actual-start-diagonal-plus-turn\n{'total': 21, 'passed': 21, 'failed': 0}\n"
+  },
+  {
+    "script": "run_aim_point_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_aim_point_tests.py.log",
+    "output": "h90-geometry\nPASS pitch-minus45/pitch-minus45-geometry\nPASS invalid-pitch/invalid-pitch-geometry\nPASS z-forward/z-forward-geometry\nPASS z-roll90/z-roll90-geometry\nPASS z-pitch90/z-pitch90-geometry\nPASS z-roll90-yaw90/z-roll90-yaw90-geometry\nPASS z-roll180/z-roll180-geometry\nPASS invalid-z/invalid-z-geometry\n{'total': 33, 'passed': 33, 'failed': 0}\n"
+  },
+  {
+    "script": "test_example.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-test_example.py.log",
+    "output": "PASS: actual Example + Subcode; current user route, live telemetry, early STOP\ntest_current_route_uses_motion_lifecycle (__main__.ExampleTest.test_current_route_uses_motion_lifecycle) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 1.439s\n\nOK\n"
+  },
+  {
+    "script": "run_shooter_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_shooter_tests.py.log",
+    "output": "lue-stops\nPASS configured/missing-encoder-response-stops-after-timeout\nPASS configured/explicit-stop-clears-output-and-ready\nPASS configured/complete-telemetry-even-when-off\nPASS angle-changed/changed-geometry-preserves-reference-conditions\nPASS height-changed/changed-geometry-preserves-reference-conditions\n{'total': 44, 'passed': 44, 'failed': 0}\n"
+  },
+  {
+    "script": "run_shooter_integration_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_shooter_integration_tests.py.log",
+    "output": "tion/route-interruption-stops-flywheel\nPASS legacy-integration/one-drive-stop-failure-still-stops-flywheel-and-camera\nPASS legacy-integration/switching-selected-tag-immediately-stops-output\nPASS legacy-integration/full-telemetry-same-packet\nPASS legacy-integration/unrelated-route-does-not-initialize-shooter\n{'total': 20, 'passed': 20, 'failed': 0}\n"
+  },
+  {
+    "script": "run_field_drive_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_field_drive_tests.py.log",
+    "output": "low-turn/independent-translation-and-turn-limits\nPASS slow-turn/diagonal-vector-respects-translation-limit\nPASS slow-turn/field-translation-while-turning\nPASS slow-turn/after-turn-stick-forward-is-still-field-plus-Y\nPASS slow-turn/MOVE-uses-translation-limit\nPASS slow-turn/TURN-uses-independent-turn-limit\n{'total': 114, 'passed': 114, 'failed': 0}\n"
+  },
+  {
+    "script": "run_robot_api_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_robot_api_tests.py.log",
+    "output": "quested-door-stops-active-motors-and-reports-name\nPASS DoorServoBehaviorTest/servo-write-failure-stops-drive-and-records-stack\nPASS DoorServoBehaviorTest/route-exit-does-not-command-door-back-to-zero\nPASS DoorServoBehaviorTest/capital-Door-uses-normalized-position-directly\nPASS DoorServoBehaviorTest/capital-Door-rejects-position--1.0\nPASS DoorServoBehaviorTest/capital-Door-rejects-position-1.01\nPASS DoorServoBehaviorTest/capital-Door-rejects-position-NaN\n{'total': 63, 'passed': 63, 'failed': 0}\n"
+  },
+  {
+    "script": "run_startup_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_startup_tests.py.log",
+    "output": "-out-with-no-power\nPASS\tSTOP-during-calibration-exits-without-fault-or-power\nPASS\thardware-fault-during-wait-fails-without-full-timeout\nPASS\truntime-CALIBRATING-still-stops-immediately\nPASS\theld-mechanism-inputs-never-power-during-calibration\nPASS\tthread-interruption-cancels-calibration-without-fault\nCASES\t8\n\n{'total': 8, 'passed': 8, 'failed': 0}\n"
+  },
+  {
+    "script": "run_bad_read_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_bad_read_tests.py.log",
+    "output": "ter-three-extra-reads\nPASS\tSTOP-during-retry-cancels-before-another-I2C-read\nPASS\tthread-cancel-during-retry-is-not-a-hardware-fault\nPASS\tfresh-hardware-fault-is-not-masked-by-bad-read-recovery\nPASS\tINIT-bad-read-can-recover-into-normal-calibration\nPASS\tMOVE-pauses-and-resumes-only-after-a-fresh-read\nCASES\t8\n\n{'total': 8, 'passed': 8, 'failed': 0}\n"
+  },
+  {
+    "script": "run_test_mechanism_tests.py",
+    "exit_code": 0,
+    "log": "C:\\Users\\lenovo\\AppData\\Local\\hermes\\cache\\scratch\\mechanisms-run_test_mechanism_tests.py.log",
+    "output": "SS\tRT-priority-over-both-bumpers\nPASS\tRB-priority-over-LB\nPASS\tpartial-RT-press-is-active\nPASS\tRT-at-deadzone-boundary-stays-idle\nPASS\trelease-RT-to-RB\nPASS\trelease-RT-to-LB\nPASS\trelease-RT-to-idle\nPASS\tgamepad2-A-cannot-override-idle-stop\nPASS\trelease-RT-still-closes-and-stops-during-blocking-aim\nCASES\t13\n\n{'total': 13, 'passed': 13, 'failed': 0}\n"
+  }
+]

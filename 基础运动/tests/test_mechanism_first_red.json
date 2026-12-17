@@ -1,0 +1,5 @@
+{
+  "exit_code": 1,
+  "stdout": "FAIL\tRT-opens-at-normalized-1-feeds-and-spins\tjava.lang.AssertionError: door position 0.005555555555555556 expected 1.0\nCASES\t1\n",
+  "stderr": "Exception in thread \"main\" java.lang.AssertionError: 1 failed\n\tat TestMechanismControlsTest.main(TestMechanismControlsTest.java:35)\n"
+}

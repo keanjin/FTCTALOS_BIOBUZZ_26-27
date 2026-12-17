@@ -1,0 +1,59 @@
+{
+  "total": 858,
+  "passed": 852,
+  "failed": 6,
+  "preexisting_shooter_manual_mode_failures": [
+    {
+      "suite": "shooter_integration_results.json",
+      "name": "integration/gamepad2-A-held-starts-once",
+      "ok": false,
+      "error": "java.lang.AssertionError: held A toggled repeatedly"
+    },
+    {
+      "suite": "shooter_integration_results.json",
+      "name": "integration/gamepad2-release-repress-on-off-on-off",
+      "ok": false,
+      "error": "java.lang.AssertionError: expected exactly two spin-up blocks"
+    },
+    {
+      "suite": "shooter_integration_results.json",
+      "name": "integration/INIT-held-button-cannot-start-flywheel",
+      "ok": false,
+      "error": "java.lang.AssertionError: INIT held button armed shooter"
+    },
+    {
+      "suite": "shooter_integration_results.json",
+      "name": "integration/queued-edge-at-START-requires-new-press",
+      "ok": false,
+      "error": "java.lang.AssertionError: queued pre-route edge armed shooter"
+    },
+    {
+      "suite": "shooter_integration_results.json",
+      "name": "integration/gamepad1-A-alone-never-enables-shooter",
+      "ok": false,
+      "error": "java.lang.AssertionError: aim button spun flywheel"
+    },
+    {
+      "suite": "shooter_integration_results.json",
+      "name": "integration/switching-selected-tag-immediately-stops-output",
+      "ok": false,
+      "error": "java.lang.AssertionError: nonzero output after stop condition"
+    }
+  ],
+  "baseline_same_failures": true,
+  "bad_read_cases": 8,
+  "bad_read_cases_passed": 8,
+  "sdk_compiled": true,
+  "joystick_mapping_changed": false,
+  "joystick_change_pending_user_clarification": true,
+  "physical_I2C_cause_confirmed": false,
+  "flashed": false,
+  "apk": "E:\\FTC\\26-27\\code\\_build\\diagnostic\\TeamCode-pinpoint-retry.apk",
+  "apk_sha256": "84bc3e6b0dd268c9a2a360435dedfd70a95e10d51084fb702bac5609a98035ac",
+  "source_sha256": {
+    "Subcode": "0bb3d59de4a23ab7e63afc691bd24b8b11bfce6551b946b640df4f1edc244ba3",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "test": "4edd33b1da63aa5d57040ff28982aa8d1e243634fe20f7e3e25bf3bf74c6f3be",
+    "Example": "d50e102df097dc498a160a99a32a9600a13528f3a5f5fcccb8a846ec0f980e20"
+  }
+}

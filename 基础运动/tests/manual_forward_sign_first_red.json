@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\FTC\\26-27\\code\\基础运动\\tests\\run_teleop_tests.py\", line 41, in <module>\n    assert ran.returncode==0,(ran.stdout,ran.stderr)\n           ^^^^^^^^^^^^^^^^^\nAssertionError: ('ACTUAL_START\\t-165.0\\t164.3\\t180.0\\nFAIL\\tactual-start-forward-sign-corrected\\tjava.lang.AssertionError: wheel 0 channel mismatch\\nPASS\\tactual-start-right-channel-swap\\nPASS\\tactual-start-right-stick-turn-unchanged\\nFAIL\\tactual-start-diagonal-plus-turn\\tjava.lang.AssertionError: wheel 0 channel mismatch\\nCASES\\t4\\n', 'Exception in thread \"main\" java.lang.AssertionError: 2 failed\\n\\tat ManualBindingActualStartTest.main(ManualBindingActualStartTest.java:50)\\n')\n",
+  "backup": "E:\\FTC\\26-27\\code\\_build\\bak\\manual_forward_sign_20261201_114147"
+}

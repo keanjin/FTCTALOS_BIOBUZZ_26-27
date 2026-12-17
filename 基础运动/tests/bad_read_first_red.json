@@ -1,0 +1,5 @@
+{
+  "exit_code": 1,
+  "stdout": "FAIL\tsingle-BAD_READ-at-Shooter-start-pauses-all-and-recovers\tjava.lang.AssertionError: single bad frame still aborts: Subcode [Shooter start]: IllegalStateException: Pinpoint not READY: FAULT_BAD_READ\nCASES\t1\n",
+  "stderr": "Exception in thread \"main\" java.lang.AssertionError: 1 failed\n\tat PinpointBadReadTest.main(PinpointBadReadTest.java:38)\n"
+}

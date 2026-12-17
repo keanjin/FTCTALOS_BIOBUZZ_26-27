@@ -1,0 +1,43 @@
+{
+  "tested": 6,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "name": "right-bumper-missing-intake-error-visible",
+      "ok": true
+    },
+    {
+      "name": "right-trigger-missing-intake-error-visible",
+      "ok": true
+    },
+    {
+      "name": "START-not-READY-error-visible",
+      "ok": true
+    },
+    {
+      "name": "RB-with-named-devices-does-not-stop-early",
+      "ok": true
+    },
+    {
+      "name": "RT-with-named-devices-does-not-stop-early",
+      "ok": true
+    },
+    {
+      "name": "operator-STOP-during-aim-is-not-a-hardware-error",
+      "ok": true
+    }
+  ],
+  "sdk_compiled": true,
+  "source_sha256": {
+    "Subcode": "0b29e0fe3581c1d2cb99267c6f52dbb7ca9adec07573e4328edb0ba60a6ecc80",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "test": "09a1b7df48ed3068b614796885b6da6e8a9d515c11303feaead0f0ae66a7c2fe"
+  },
+  "apk": "E:\\FTC\\26-27\\code\\_build\\diagnostic\\TeamCode-diagnostic.apk",
+  "apk_sha256": "2f19c47bfddca5af7265467283d2e73b9a5e2567e298a90c9344bdb11ad7ca58",
+  "physical_stop_cause_confirmed": false,
+  "motion_migrated_to_pedro": false,
+  "agent_flashed": false,
+  "preserved_aim_offset_x_cm": "16.5"
+}

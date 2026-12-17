@@ -1,0 +1,47 @@
+{
+  "passed": 893,
+  "failed": 0,
+  "suites": {
+    "last_results.json": 549,
+    "vision_results.json": 19,
+    "teleop_results.json": 21,
+    "aimpoint_results.json": 33,
+    "shooter_results.json": 44,
+    "shooter_integration_results.json": 20,
+    "field_drive_results.json": 114,
+    "robot_api_results.json": 63,
+    "startup_results.json": 8,
+    "bad_read_results.json": 8,
+    "test_mechanism_results.json": 13,
+    "Example": 1
+  },
+  "actual_test_mechanism_cases": 13,
+  "legacy_gamepad2_cases": 20,
+  "sdk_build": true,
+  "flashed": false,
+  "physical_retest": false,
+  "door_position_unit": "normalized 0..1",
+  "door_open": 1.0,
+  "door_close": 0.55,
+  "trigger_deadzone": 0.1,
+  "priority": [
+    "RT",
+    "RB",
+    "LB",
+    "idle"
+  ],
+  "start_preserved": {
+    "START_X_CM": "-165",
+    "START_Y_CM": "164.3",
+    "START_HEADING_DEG": "180"
+  },
+  "manual_call_preserved": true,
+  "source_sha256": {
+    "test": "139e06fa7a6a88566a9fd17e37faba1e5c2a0b419a7019e7535f9ab6aedb956e",
+    "Subcode": "20f179ededdd6341d813d85e74a5f63c4e816d5a469f5c211a3cc4453f2d5f4b",
+    "Shooter": "7e32be5563c5ccf7dd42c69b6a80787d2de27f9f820e0250198a146d86ef6969",
+    "Example": "d50e102df097dc498a160a99a32a9600a13528f3a5f5fcccb8a846ec0f980e20"
+  },
+  "apk": "E:\\FTC\\26-27\\code\\_build\\diagnostic\\TeamCode-test-mechanisms.apk",
+  "apk_sha256": "7ce8a9cc0caed7359bde6f59ecaa8457c52bef178f64138e8245f77e084ce44e"
+}

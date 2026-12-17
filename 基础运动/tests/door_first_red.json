@@ -1,0 +1,5 @@
+{
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\FTC\\26-27\\code\\基础运动\\tests\\run_robot_api_tests.py\", line 23, in <module>\n    assert built.returncode==0,built.stdout+built.stderr\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError: E:\\FTC\\26-27\\code\\�����˶�\\tests\\DoorServoBehaviorTest.java:29: ����: �Ҳ�������\n            op.door(0); require(servo.position==0,\"0 degrees\");\n              ^\n  ����:   ���� door(int)\n  λ��: ����ΪSubcode�ı��� op\nE:\\FTC\\26-27\\code\\�����˶�\\tests\\DoorServoBehaviorTest.java:30: ����: �Ҳ�������\n            op.door(90); require(servo.position==.5,\"90 degrees\");\n              ^\n  ����:   ���� door(int)\n  λ��: ����ΪSubcode�ı��� op\nE:\\FTC\\26-27\\code\\�����˶�\\tests\\DoorServoBehaviorTest.java:31: ����: �Ҳ�������\n            op.door(180); require(servo.position==1,\"180 degrees\");\n              ^\n  ����:   ���� door(int)\n  λ��: ����ΪSubcode�ı��� op\n3 ������\n\n"
+}

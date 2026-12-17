@@ -1,0 +1,79 @@
+{
+  "total": 17,
+  "passed": 13,
+  "failed": 4,
+  "results": [
+    {
+      "name": "unconfigured/reject-unconfigured-test-start",
+      "ok": true
+    },
+    {
+      "name": "configured/TeleOp-registration",
+      "ok": true
+    },
+    {
+      "name": "configured/A-held-triggers-once",
+      "ok": true
+    },
+    {
+      "name": "configured/A-release-repress-triggers-twice",
+      "ok": true
+    },
+    {
+      "name": "configured/A-held-through-blocking-aim-no-repeat",
+      "ok": true
+    },
+    {
+      "name": "configured/neutral-no-motion",
+      "ok": true
+    },
+    {
+      "name": "configured/stick-deadband",
+      "ok": true
+    },
+    {
+      "name": "configured/left-forward-uses-old-lateral-channel",
+      "ok": false,
+      "error": "java.lang.AssertionError: forward channel was not swapped"
+    },
+    {
+      "name": "configured/left-backward-uses-opposite-lateral-channel",
+      "ok": false,
+      "error": "java.lang.AssertionError: backward channel was not swapped"
+    },
+    {
+      "name": "configured/left-right-uses-old-longitudinal-channel",
+      "ok": false,
+      "error": "java.lang.AssertionError: right channel was not swapped"
+    },
+    {
+      "name": "configured/left-left-uses-opposite-longitudinal-channel",
+      "ok": false,
+      "error": "java.lang.AssertionError: left channel was not swapped"
+    },
+    {
+      "name": "configured/right-stick-clockwise",
+      "ok": true
+    },
+    {
+      "name": "configured/right-stick-counterclockwise",
+      "ok": true
+    },
+    {
+      "name": "configured/combined-input-power-limit",
+      "ok": true
+    },
+    {
+      "name": "configured/manual-metre-telemetry",
+      "ok": true
+    },
+    {
+      "name": "configured/STOP-before-start",
+      "ok": true
+    },
+    {
+      "name": "configured/manual-IMU-fault-stops",
+      "ok": true
+    }
+  ]
+}

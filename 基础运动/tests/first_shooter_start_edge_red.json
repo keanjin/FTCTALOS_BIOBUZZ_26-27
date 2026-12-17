@@ -1,0 +1,88 @@
+{
+  "total": 20,
+  "passed": 19,
+  "failed": 1,
+  "results": [
+    {
+      "name": "integration/gamepad2-A-held-starts-once",
+      "ok": true
+    },
+    {
+      "name": "integration/gamepad2-release-repress-on-off-on-off",
+      "ok": true
+    },
+    {
+      "name": "integration/INIT-held-button-cannot-start-flywheel",
+      "ok": true
+    },
+    {
+      "name": "integration/queued-edge-at-START-requires-new-press",
+      "ok": false,
+      "error": "java.lang.AssertionError: queued pre-route edge armed shooter"
+    },
+    {
+      "name": "integration/gamepad1-A-alone-never-enables-shooter",
+      "ok": true
+    },
+    {
+      "name": "integration/gamepad2-off-processed-inside-blocking-aim",
+      "ok": true
+    },
+    {
+      "name": "integration/distance-command-updates-inside-blocking-aim",
+      "ok": true
+    },
+    {
+      "name": "integration/lost-tag-disarms-and-reappearing-tag-does-not-restart",
+      "ok": true
+    },
+    {
+      "name": "integration/stale-image-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "integration/frozen-camera-frame-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "integration/Full3D-loss-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "integration/IMU-fault-stops-flywheel-too",
+      "ok": true
+    },
+    {
+      "name": "integration/STOP-removes-flywheel-output",
+      "ok": true
+    },
+    {
+      "name": "integration/route-return-stops-and-IDLE-button-cannot-rearm",
+      "ok": true
+    },
+    {
+      "name": "integration/route-runtime-exception-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "integration/route-interruption-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "integration/one-drive-stop-failure-still-stops-flywheel-and-camera",
+      "ok": true
+    },
+    {
+      "name": "integration/switching-selected-tag-immediately-stops-output",
+      "ok": true
+    },
+    {
+      "name": "integration/full-telemetry-same-packet",
+      "ok": true
+    },
+    {
+      "name": "integration/unrelated-route-does-not-initialize-shooter",
+      "ok": true
+    }
+  ]
+}

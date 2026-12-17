@@ -1,0 +1,87 @@
+{
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "name": "legacy-integration/gamepad2-A-held-starts-once",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/gamepad2-release-repress-on-off-on-off",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/INIT-held-button-cannot-start-flywheel",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/queued-edge-at-START-requires-new-press",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/gamepad1-A-alone-never-enables-shooter",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/gamepad2-off-processed-inside-blocking-aim",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/distance-command-updates-inside-blocking-aim",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/lost-tag-configured-standby-and-reacquisition-auto-resume",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/stale-image-uses-configured-standby",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/frozen-camera-frame-uses-configured-standby",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/Full3D-loss-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/IMU-fault-stops-flywheel-too",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/STOP-removes-flywheel-output",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/route-return-stops-and-IDLE-button-cannot-rearm",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/route-runtime-exception-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/route-interruption-stops-flywheel",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/one-drive-stop-failure-still-stops-flywheel-and-camera",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/switching-selected-tag-immediately-stops-output",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/full-telemetry-same-packet",
+      "ok": true
+    },
+    {
+      "name": "legacy-integration/unrelated-route-does-not-initialize-shooter",
+      "ok": true
+    }
+  ]
+}

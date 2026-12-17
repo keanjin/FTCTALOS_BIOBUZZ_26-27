@@ -1,0 +1,7 @@
+{
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Exception in thread \"main\" java.lang.AssertionError: MOVE never activated a real Pedro Follower path\n\tat PedroIntegrationContractTest.main(PedroIntegrationContractTest.java:22)\n",
+  "core_jar": "C:\\Users\\lenovo\\.gradle\\caches\\modules-2\\files-2.1\\com.pedropathing\\core\\2.0.5\\92e3112bf140ca9a9c6fcb7da4adc5263d48be53\\core-2.0.5.jar",
+  "core_sha256": "75d250508f5c56e599863fe343d9d05701723e04b3567896cbc0222f1fcae400"
+}

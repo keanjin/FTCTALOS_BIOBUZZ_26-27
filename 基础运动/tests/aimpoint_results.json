@@ -1,0 +1,139 @@
+{
+  "total": 33,
+  "passed": 33,
+  "failed": 0,
+  "results": [
+    {
+      "name": "default/live-ranges-before-A-with-pitch-45",
+      "ok": true
+    },
+    {
+      "name": "default/centimetre-pose-converted-to-metres",
+      "ok": true
+    },
+    {
+      "name": "default/deadband-inside-finishes-without-waiting",
+      "ok": true
+    },
+    {
+      "name": "default/deadband-outside-not-aligned",
+      "ok": true
+    },
+    {
+      "name": "default/negative-deadband-inside",
+      "ok": true
+    },
+    {
+      "name": "default/missing-Full3D-is-not-zero-range",
+      "ok": true
+    },
+    {
+      "name": "default/missing-Full3D-does-not-rotate",
+      "ok": true
+    },
+    {
+      "name": "default/wrong-ID-not-recognized-as-selected-target",
+      "ok": true
+    },
+    {
+      "name": "default/loss-clears-both-status-and-ranges",
+      "ok": true
+    },
+    {
+      "name": "default/manual-turn-clears-live-aligned-status",
+      "ok": true
+    },
+    {
+      "name": "default/target-selection-updates-live-before-aim-call",
+      "ok": true
+    },
+    {
+      "name": "default/frozen-frame-clears-live-telemetry",
+      "ok": true
+    },
+    {
+      "name": "default/behind-camera-pose-invalid",
+      "ok": true
+    },
+    {
+      "name": "default/nonfinite-orientation-invalid",
+      "ok": true
+    },
+    {
+      "name": "x-right/x-right-geometry",
+      "ok": true
+    },
+    {
+      "name": "x-right/x-right-drives-offset-correct-direction",
+      "ok": true
+    },
+    {
+      "name": "x-left/x-left-geometry",
+      "ok": true
+    },
+    {
+      "name": "x-left/x-left-drives-offset-correct-direction",
+      "ok": true
+    },
+    {
+      "name": "y-up/y-up-geometry",
+      "ok": true
+    },
+    {
+      "name": "x-right-yaw90/x-right-yaw90-geometry",
+      "ok": true
+    },
+    {
+      "name": "x-right-pitch90/x-right-pitch90-geometry",
+      "ok": true
+    },
+    {
+      "name": "y-up-roll90/y-up-roll90-geometry",
+      "ok": true
+    },
+    {
+      "name": "y-up-upright-tag/y-up-upright-tag-geometry",
+      "ok": true
+    },
+    {
+      "name": "pitch0/pitch0-geometry",
+      "ok": true
+    },
+    {
+      "name": "pitch90/pitch90-geometry",
+      "ok": true
+    },
+    {
+      "name": "pitch-minus45/pitch-minus45-geometry",
+      "ok": true
+    },
+    {
+      "name": "invalid-pitch/invalid-pitch-geometry",
+      "ok": true
+    },
+    {
+      "name": "z-forward/z-forward-geometry",
+      "ok": true
+    },
+    {
+      "name": "z-roll90/z-roll90-geometry",
+      "ok": true
+    },
+    {
+      "name": "z-pitch90/z-pitch90-geometry",
+      "ok": true
+    },
+    {
+      "name": "z-roll90-yaw90/z-roll90-yaw90-geometry",
+      "ok": true
+    },
+    {
+      "name": "z-roll180/z-roll180-geometry",
+      "ok": true
+    },
+    {
+      "name": "invalid-z/invalid-z-geometry",
+      "ok": true
+    }
+  ]
+}
